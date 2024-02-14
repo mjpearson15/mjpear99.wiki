@@ -1,0 +1,1 @@
+In this lab, we continued to get more familiar with packet tracer by building a connection between a switch and four PCs and continued to note the MAC and IP addresses for them. We also used the PCs command prompt quite a bit to see if we could successfully ping the other computers which will also be a helpful tool for future labs. 
